@@ -1,0 +1,26 @@
+/* Tokens KVS v0 (product-design/references/tokens.md). Sin fuentes externas, sin JS, sin cookies. */
+:root{--canvas:#f5f6f8;--surface:#fff;--border:#e2e6ec;--text:#202a35;--muted:#596675;--link:#167968;--space:8px;--radius:14px}
+*{box-sizing:border-box}
+html{font-size:100%}
+body{margin:0;background:var(--canvas);color:var(--text);font:1rem/1.65 system-ui,-apple-system,"Segoe UI",Inter,Roboto,Arial,sans-serif}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:calc(var(--space)*2);top:calc(var(--space)*2);background:var(--surface);padding:var(--space) calc(var(--space)*2);border-radius:8px}
+header,main,footer{max-width:44rem;margin:0 auto;padding:0 calc(var(--space)*3)}
+header{padding-top:calc(var(--space)*6)}
+.eyebrow{font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;font-weight:650;color:var(--muted);margin:0}
+h1{font-size:clamp(1.9rem,5vw,2.6rem);line-height:1.15;margin:calc(var(--space)*1.5) 0 calc(var(--space)*2)}
+h2{font-size:1.2rem;margin:calc(var(--space)*5) 0 var(--space)}
+.lead{font-size:1.125rem;color:var(--muted)}
+main{padding-bottom:calc(var(--space)*6)}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:calc(var(--space)*3);margin-top:calc(var(--space)*3)}
+.grid{display:grid;gap:calc(var(--space)*2);grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));margin-top:calc(var(--space)*3)}
+.grid .card{margin:0}
+.card h3{margin:0 0 var(--space);font-size:1rem}
+.card p{margin:0;color:var(--muted)}
+a{color:var(--link);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--link);outline-offset:3px;border-radius:4px}
+nav a{display:inline-block;min-height:44px;padding:10px 0;margin-right:calc(var(--space)*3)}
+ul{padding-left:1.25rem}
+li{margin:calc(var(--space)/2) 0}
+footer{border-top:1px solid var(--border);padding-top:calc(var(--space)*3);padding-bottom:calc(var(--space)*6);color:var(--muted);font-size:.9rem}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad · Kevin Video Studio</title>
+<meta name="description" content="Cómo Kevin Video Studio accede, usa, guarda y protege los datos de las API de Google.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header>
+  <p class="eyebrow">Kevin Video Studio</p>
+  <h1>Política de privacidad</h1>
+  <nav aria-label="Principal"><a href="./">Inicio</a><a href="privacy.html" aria-current="page">Política de privacidad</a><a href="./#condiciones">Condiciones</a></nav>
+  <p class="lead">Última actualización: 21 de diciembre de 2026</p>
+</header>
+<main id="contenido">
+  <h2>1. Quién usa la aplicación</h2>
+  <p>Kevin Video Studio (en la pantalla de consentimiento de Google aparece como «Shorts Kevin») es una herramienta de uso exclusivamente personal de Kevin Monroy. Solo la usa él, con sus propias cuentas de Google y sus propios canales de YouTube. No ofrece cuentas a terceros ni está dirigida a menores.</p>
+
+  <h2>2. Datos de Google a los que accede</h2>
+  <ul>
+    <li><strong>YouTube Data API</strong> (<code>youtube.readonly</code>): identificador y nombre del canal, y lista de sus videos con título, identificador, duración y fecha de publicación.</li>
+    <li><strong>YouTube Analytics API</strong> (<code>yt-analytics.readonly</code>): estadísticas agregadas de sus canales y videos, como vistas, vistas comprometidas, tiempo de visualización, porcentaje visto, likes, número de comentarios, veces compartido, y suscriptores ganados y perdidos.</li>
+    <li><strong>Publicación</strong> (<code>youtube.upload</code>; en algunas autorizaciones anteriores también <code>youtube</code>): la usa únicamente un componente de publicación separado, para subir a los canales de Kevin los videos que él selecciona y aprueba de forma expresa. Las credenciales de analítica son solo de lectura y no pueden publicar.</li>
+  </ul>
+  <p>La aplicación no lee el contenido de los comentarios, mensajes, listas privadas, historial de visualización ni datos personales de los espectadores. YouTube Analytics solo entrega datos agregados.</p>
+
+  <h2>3. Cómo se usan</h2>
+  <p>Solo para que Kevin vea el rendimiento de sus propios videos, compare resultados, planee contenido y, cuando él lo decide, publique sus videos. Los datos no se usan para publicidad, no se venden ni se usan para elaborar perfiles de otras personas.</p>
+
+  <h2>4. Dónde se guardan y cómo se protegen</h2>
+  <ul>
+    <li>Los datos se guardan en una base de datos local en la computadora de Kevin. La aplicación no tiene servidores propios.</li>
+    <li>Los tokens de acceso se cifran con la protección de datos de Windows (DPAPI) y nunca se escriben en registros, reportes ni repositorios.</li>
+    <li>El panel de consulta solo es accesible desde la propia computadora (127.0.0.1).</li>
+  </ul>
+
+  <h2>5. Con quién se comparten</h2>
+  <p>Con nadie. Los datos obtenidos de las API de Google, incluidos los reportes y métricas agregados o derivados de ellos, se procesan únicamente en la computadora de Kevin. No se transfieren a terceros: ni a servicios de inteligencia artificial en la nube, ni a plataformas publicitarias, intermediarios de datos o revendedores de información, salvo que la ley lo exija. Kevin Video Studio no usa datos de las API de Google para desarrollar, mejorar ni entrenar modelos de inteligencia artificial o aprendizaje automático.</p>
+
+  <h2>6. Uso limitado</h2>
+  <p>El uso y la transferencia a cualquier otra aplicación de la información recibida de las API de Google se ajusta a la <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de datos de usuario de los servicios de las API de Google</a>, incluidos los requisitos de uso limitado.</p>
+  <p lang="en"><em>Kevin Video Studio's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</em></p>
+
+  <h2>7. Conservación y eliminación</h2>
+  <p>Los datos se conservan en la computadora de Kevin solo mientras la autorización siga vigente y él los necesite; no se guardan de forma indefinida. La aplicación sincroniza a diario y comprueba que la autorización siga vigente. Kevin puede borrar en cualquier momento los datos y credenciales de un canal con un comando local de eliminación, que además verifica que no quede nada.</p>
+  <p>El acceso de la aplicación se puede revocar en cualquier momento desde la <a href="https://security.google.com/settings/security/permissions">página de configuración de seguridad de Google</a>. Si se revoca, la aplicación deja de obtener datos nuevos y los datos y credenciales obtenidos con esa autorización se eliminan en un plazo máximo de 7 días naturales.</p>
+
+  <h2>8. Servicios de YouTube</h2>
+  <p>La aplicación usa los Servicios de API de YouTube. Al usarla se aceptan las <a href="https://www.youtube.com/t/terms">Condiciones de servicio de YouTube</a>. Consulta también la <a href="https://policies.google.com/privacy">Política de privacidad de Google</a>.</p>
+
+  <h2>9. Cookies</h2>
+  <p>Este sitio no usa cookies. El panel local de la aplicación, que solo se abre en la propia computadora, usa únicamente una cookie técnica de seguridad de su software (Streamlit) contra falsificación de solicitudes. No hay cookies de seguimiento ni de publicidad, y no se muestran anuncios.</p>
+
+  <h2>10. Cambios y contacto</h2>
+  <p>Si esta política cambia, se actualizará la fecha de esta página y Kevin volverá a aceptarla antes de que la aplicación acceda a datos nuevos.</p>
+  <p>Para preguntas o quejas sobre estas prácticas de privacidad, abre un <em>issue</em> en el <a href="https://github.com/zeke2705/zeke2705.github.io/issues">repositorio público de este sitio</a>. <strong>Los issues son públicos: no incluyas datos personales, credenciales ni información privada.</strong> Para un asunto privado, usa el correo de asistencia que muestra la pantalla de consentimiento de Google.</p>
+</main>
+<footer>
+  <p>Kevin Video Studio · Proyecto personal · <a href="./">Inicio</a></p>
+</footer>
+</body>
+</html>
