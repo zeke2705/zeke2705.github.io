@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Portafolio de Kevin Efrén Monroy Monzón. Desarrollo de software, automatización y diseño de herramientas para gestionar citas por WhatsApp.">
+<meta name="theme-color" content="#fcfbf7">
+<title>Kevin Efrén Monroy Monzón · Portafolio de software</title>
+<style>
+*{box-sizing:border-box}
+:root{--paper:#fcfbf7;--ink:#132f32;--dark:#103b39;--green:#096357;--acid:#dbfc8e;--gray:#46615f;--line:#cbd7cf}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.28em}
+a:hover{text-decoration:underline;color:var(--green)}
+a:focus-visible,button:focus-visible{outline:3px solid #d16c22;outline-offset:4px}
+.wrap{width:min(1120px,88%);margin:auto}
+header,footer,.brand,.link,.cap,.line,.tabs,.bar{display:flex;align-items:center}
+header,footer,.line,.bar{justify-content:space-between}
+header{padding:23px 0;border-bottom:1px solid var(--line);gap:20px}
+.brand,.link{gap:10px;text-decoration:none;font-weight:650;font-size:15px}
+.brand{letter-spacing:-.025em}
+.mark{background:var(--dark);color:var(--acid);width:42px;height:42px;border-radius:14px;display:grid;place-items:center}
+.link svg{width:17px;height:17px}
+.cap,.mon{font:600 11px/1.4 ui-monospace,"SFMono-Regular",Consolas,monospace;text-transform:uppercase;letter-spacing:.1em}
+.cap{gap:11px;color:var(--green)}
+.cap:before{content:"";width:8px;height:8px;border:2px solid currentColor;border-radius:50%}
+.intro{display:grid;grid-template-columns:1.35fr 1fr;align-items:end;gap:5%;padding:clamp(49px,6vw,84px) 0}
+h1,h2,p{margin:0}
+h1{font-size:clamp(50px,6vw,82px);font-weight:550;line-height:1.02;letter-spacing:-.068em;margin:20px 0 0}
+h1 span{color:var(--green);font:italic 1.07em/.97 Georgia,serif;letter-spacing:-.06em}
+.intro p{font-size:clamp(18px,1.6vw,22px);line-height:1.5;letter-spacing:-.02em;padding:0 0 4px;text-wrap:pretty;max-width:38ch}
+.case{position:relative;display:grid;grid-template-columns:1fr 1.06fr;border-radius:28px;overflow:hidden;background:var(--dark);color:#fff}
+.left{padding:clamp(32px,4.4vw,62px);align-self:center}
+.left .cap{color:var(--acid)}
+h2{font-size:clamp(36px,3.6vw,54px);line-height:1.07;letter-spacing:-.048em;font-weight:550;text-wrap:balance;margin:23px 0 19px}
+.left p{color:#d0e5df;max-width:41ch;font-size:17px;text-wrap:pretty}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:30px}
+.tags span{color:#eefff8;border:1px solid #54817a;padding:6px 11px;border-radius:40px;font-size:13px}
+.sample{background-color:#194b46;background-image:radial-gradient(#ffffff24 .8px,transparent 1px);background-size:17px 17px;display:grid;place-items:center;padding:44px 10%;margin:0;gap:15px;align-content:center;min-width:0}
+.card{border-radius:20px;background:#f3f6f1;color:var(--ink);width:100%;max-width:390px;box-shadow:0 12px 26px #042a273b;position:relative;text-align:left}
+.line{padding:18px 21px;border-bottom:1px solid var(--line);gap:8px}
+.line strong{font-size:15px;letter-spacing:-.02em}
+.line .mon{color:var(--green);font-size:10px}
+.chat{padding:19px 20px;display:grid;align-content:center;gap:10px;min-height:166px}
+.chat p{font-size:15px;line-height:1.42;max-width:87%;width:fit-content;padding:10px 14px;border-radius:16px;background:#fff;border:1px solid #dbe4da;border-bottom-left-radius:4px}
+.chat p:last-child{justify-self:end;background:var(--acid);border:0;border-radius:16px 16px 4px 16px}
+.tabs{margin:0 13px 13px;gap:4px;padding:4px;border:1px solid #ccd8cf;border-radius:12px}
+button{border:0;border-radius:8px;background:none;color:var(--ink);line-height:1.2;font-family:inherit;font-weight:600;font-size:13px;min-height:40px;cursor:pointer;flex:1}
+button:hover{background:#dfe8de}
+button[aria-pressed=true]{background:var(--dark);color:white}
+figcaption{text-align:center;font-size:13px;color:#e1f0e8;text-wrap:balance}
+.notes{display:grid;grid-template-columns:1fr 1fr;gap:7%;padding:50px 0}
+.notes section{border-top:1px solid var(--line);padding-top:20px}
+h3{font-size:20px;margin:0 0 8px;letter-spacing:-.03em;font-weight:600}
+.notes p,footer{color:var(--gray);font-size:15px;max-width:58ch}
+footer{border-top:1px solid var(--line);max-width:none;gap:18px;padding:24px 0 38px;flex-wrap:wrap}
+footer .link{color:var(--green)}
+@media(max-width:810px){
+.intro,.case{grid-template-columns:1fr;gap:0}
+.intro p{margin-top:24px;max-width:44ch}.intro{padding:48px 0}
+.left{padding:36px}.left p{max-width:52ch}.tags{margin-top:22px}
+.sample{padding:32px 6% 24px}.notes{gap:26px}
+}
+@media(max-width:560px){
+.wrap{width:90%}header{padding:16px 0}.mark{height:38px;width:38px}.brand,.link{font-size:14px}
+.intro{padding:36px 0}h1{font-size:clamp(42px,12vw,60px);margin-top:14px}
+.intro p{margin-top:21px;font-size:18px}.left{padding:30px 23px}.left p{font-size:16px}
+.cap{font-size:10px}.left .cap{letter-spacing:.065em}h2{font-size:35px;margin-top:18px}
+.case{border-radius:22px}.notes{grid-template-columns:1fr;padding:36px 0}
+.chat{padding:15px;min-height:180px}.chat p{max-width:94%;font-size:14px}
+.tabs{margin:0 8px 10px;gap:2px}.tabs button{padding:0 3px;font-size:12px}
+.line{padding:14px}.line strong{font-size:14px}.tags span{font-size:12px}
+footer{gap:9px}.sample{padding:24px 4% 20px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<a class="brand" href="#perfil"><span class="mark"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 30 30"><path d="M4 5v20M16 5 5 15l11 10M16 17v-4l5 5 5-5v12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Kevin Monroy</a>
+<a href="https://github.com/zeke2705" class="link" rel="noreferrer">GitHub <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4 14 14 4M4 4h10v10" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></a>
+</header>
+<main>
+<div class="intro" id="perfil">
+<div><div class="cap">Portafolio de software · México</div>
+<h1>Kevin Efrén<br><span>Monroy Monzón</span></h1></div>
+<p>Desarrollo herramientas que conectan conversaciones con tareas concretas, desde consultar un horario hasta organizar la agenda de un equipo.</p>
+</div>
+<article class="case" aria-labelledby="titulo">
+<div class="left">
+<div class="cap">Proyecto en desarrollo</div>
+<h2 id="titulo">Citas por WhatsApp</h2>
+<p>Estoy desarrollando un asistente para consultar disponibilidad y coordinar citas. El equipo revisa las solicitudes en un panel y puede tomar la conversación cuando una persona necesita ayuda.</p>
+<div class="tags"><span>WhatsApp Cloud API</span><span>Node.js</span><span>SQLite</span></div>
+</div>
+<figure class="sample">
+<div class="card">
+<div class="line"><strong>Agenda de citas</strong><span class="mon" id="counter">01 / 03</span></div>
+<div class="chat" aria-live="polite" aria-atomic="true">
+<p id="q">¿Tienen espacio el viernes por la tarde?</p>
+<p id="a">Hay dos horarios disponibles. ¿Te queda mejor a las 4 o a las 6?</p>
+</div>
+<div class="tabs" role="group" aria-label="Etapas del ejemplo">
+<button type="button" aria-pressed="true">Consulta</button>
+<button type="button" aria-pressed="false">Horario</button>
+<button type="button" aria-pressed="false">Atención</button>
+</div>
+</div>
+<figcaption>Ejemplo interactivo con datos ficticios. No envía mensajes.</figcaption>
+</figure>
+</article>
+<div class="notes">
+<section><h3>Diseño de la agenda</h3><p>El panel reúne horarios, asignaciones y anticipos. Al revisar una solicitud, el equipo puede detectar si dos citas coinciden con la misma persona.</p></section>
+<section><h3>Privacidad del portafolio</h3><p>El ejemplo funciona en tu navegador. Esta página no solicita datos de clientes ni guarda tus elecciones. El proveedor de alojamiento puede registrar datos técnicos de acceso.</p></section>
+</div>
+</main>
+<footer><span>Kevin Efrén Monroy Monzón · México</span><a class="link" href="https://github.com/zeke2705" rel="noreferrer">Perfil profesional en GitHub ↗</a></footer>
+</div>
+<script>
+const q = document.getElementById("q"), a = document.getElementById("a");
+const stages = [
+ [q.textContent, a.textContent],
+ ["A las 4, por favor. ¿Ya quedó mi cita?", "Anoté tu solicitud para el viernes a las 4. El equipo aún debe confirmarla."],
+ ["¿Puedo hablar con alguien del equipo?", "Claro. Dejo tu solicitud en manos del equipo para que revisen contigo los detalles."]
+];
+const controls = document.querySelectorAll(".tabs button");
+controls.forEach((button,index) => button.addEventListener("click", () => {
+ controls.forEach((item,i) => item.setAttribute("aria-pressed", String(i===index)));
+ document.getElementById("counter").textContent = "0"+(index+1)+" / 03";
+ q.textContent=stages[index][0];
+ a.textContent=stages[index][1];
+}));
+</script>
+</body>
+</html>
